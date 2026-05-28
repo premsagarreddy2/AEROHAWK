@@ -1,0 +1,63 @@
+.help-center {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #222;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.search-container input {
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-container button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: #ffcc00;
+    color: black;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+.quick-links {
+    text-align: left;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-links ul li {
+    margin: 10px 0;
+}
+
+.quick-links a {
+    text-decoration: none;
+    color: #ffcc00;
+    font-size: 18px;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background: #ffcc00;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}

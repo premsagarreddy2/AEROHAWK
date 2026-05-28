@@ -1,0 +1,73 @@
+/* Default Dark Mode */
+
+body {
+    background-color: #333;
+    color: white;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode */
+.light-mode {
+    background-color: #f9f9f9;
+    color: black;
+}
+
+
+
+.safety-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #222;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.safety-container h1, .safety-container h2 {
+    color: #ffcc00;
+}
+
+.safety-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.safety-container ul li {
+    text-align: left;
+    padding: 8px;
+    background: #333;
+    border-radius: 5px;
+    margin: 5px 0;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: #ffcc00;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Light Mode Styles */
+.light-mode .safety-container {
+    background: #f9f9f9;
+    color: #222;
+}
+
+.light-mode .safety-container h1, 
+.light-mode .safety-container h2 {
+    color: #cc8800;
+}
+
+.light-mode .safety-container ul li {
+    background: #ddd;
+    color: #222;
+}
+
+.light-mode .contact-btn {
+    background: #cc8800;
+    color: white;
+}

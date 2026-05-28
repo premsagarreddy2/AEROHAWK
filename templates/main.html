@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AVIDETECT</title>
+
+    <!-- CSS & Icons -->
+    <link rel="stylesheet" href="/static/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- JS -->
+    <script defer src="/static/script.js"></script>
+
+    <style>
+        /* ... keep your styles unchanged here ... */
+        /* (profile-avatar, dropdown-content, profile-card, etc.) */
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="logo">
+            <img src="/static/images/dark.png" alt="Logo">
+        </div>
+        <div class="head">
+            <h1>Welcome to AEROHAWK</h1>
+            <p>AI-Powered Image Classification!</p>
+           
+    </div>
+        <div class="profile-container">
+            <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
+            {% if user_name %}
+                <div class="user-dropdown">
+                    <div class="profile-avatar" onclick="toggleDropdown()">
+                        {{ user_name[0]|upper }}
+                    </div>
+                    <div id="profileDropdown" class="dropdown-content">
+                        <a href="/profile_page">My Profile</a>
+                        <a href="/settings">Settings</a>
+                        <a href="/logout">Logout</a>
+                    </div>
+                </div>
+               
+                
+            {% else %}
+                <a href="/signin_page" class="sign-in-link">Sign In</a>
+            {% endif %}
+        </div>
+       
+    </div>
+    {% if user_name %}
+    <div class="welcome-message">Welcome, {{ user_name }}!</div>
+{% endif %}
+
+    <div class="container">
+        <h2>Upload an Image</h2>
+        {% if user_name %}
+            <input type="file" id="imageUpload" onchange="previewImage(event)">
+            <div id="imagePreview"></div>
+            <button class="upload" onclick="classifyImage()">Classify</button>
+            <div class="loader" id="loader"></div>
+            <p id="result"></p>
+        {% else %}
+            <div class="auth-message">
+                Please <a href="/signin_page">sign in</a> to use the image classification feature.
+            </div>
+        {% endif %}
+    </div>
+
+    
+
+    <div class="footer">
+        <!-- Footer content -->
+        <div class="footer_img">
+            <img class="f_img" 
+                 src="/static/images/footer_dark.png" 
+                 alt="AEROHAWK Footer Logo" 
+                 id="footerImage" 
+                 loading="lazy"
+                 width="150" height="50">
+            <p>© 2025 AEROHAWK</p>
+        </div>
+        <div class="footer-section">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="/aboutus_page">About Us</a></li>
+                <li><a href="/career_page">Careers</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="/help_page">Help Center</a></li>
+                <li><a href="/safety_page">Safety</a></li>
+                <li><a href="/faq_page">FAQs</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <ul>
+                <li><a href="mailto:contact@aerohawk.example">Email Us</a></li>
+                <li><a href="/support_page">Call Support</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <ul class="social-links">
+                <li><a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a></li>
+                <li><a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a></li>
+                <li><a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Apply theme on load
+        document.addEventListener("DOMContentLoaded", applyTheme);
+    </script>
+</body>
+</html>

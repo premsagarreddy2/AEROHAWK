@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/static/signup.css">
+    <script defer src="/static/sign_up.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Create Account</h2>
+        <form id="signupForm">  <!-- Changed to id instead of action/method -->
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Sign Up</button>
+            <div id="message"></div>  <!-- Added for displaying messages -->
+            <p class="login-link">Already have an account? <a href="/signin_page">Sign In</a></p>
+        </form>
+    </div>
+</body>
+</html>

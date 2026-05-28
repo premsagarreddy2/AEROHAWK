@@ -1,0 +1,79 @@
+/* Default Dark Mode */
+body {
+    background-color: #333;
+    color: white;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode */
+.light-mode {
+    background-color: #f9f9f9;
+    color: black;
+}
+.faq {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.faq h2 {
+    text-align: center;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #444;
+    transition: border-color 0.3s ease;
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    text-align: left;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.faq-question span {
+    font-weight: bold;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #333;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode */
+.light-mode .faq {
+    background-color: #f9f9f9;
+    color: #222;
+}
+
+.light-mode .faq-item {
+    border-bottom: 1px solid #ccc;
+}
+
+.light-mode .faq-question {
+    color: #222;
+}
+
+.light-mode .faq-answer {
+    background-color: #ddd;
+    color: #222;
+}

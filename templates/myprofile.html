@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <style>
+        .profile-container {
+            margin: 40px auto;
+            max-width: 400px;
+            background-color: #3a2d2d;
+            padding: 30px;
+            border-radius: 12px;
+            color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .profile-avatar {
+            width: 80px;
+            height: 80px;
+            font-size: 36px;
+            margin: 0 auto 15px;
+            background-color: #469149;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .profile-info {
+            margin-top: 20px;
+        }
+
+        .profile-info p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .profile-actions {
+            margin-top: 20px;
+        }
+
+        .profile-actions a {
+            text-decoration: none;
+            margin: 0 10px;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+        .profile-actions a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-avatar">{{ user_name[0]|upper }}</div>
+        <h2>{{ user_name }}</h2>
+        <div class="profile-info">
+            <p><strong>Email:</strong> {{ user_email }}</p>
+            <p><strong>Joined:</strong> {{ join_date }}</p>
+        </div>
+        <div class="profile-actions">
+            <a href="/settings">Edit Profile</a>
+            <a href="/">Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
